@@ -1,61 +1,72 @@
-# Política de Privacidade — Grupo Joy IA
+# Política de Privacidade — Grupo Joy IA (JOY IA PRO)
 
-**Última atualização: 24 de novembro de 2026**
+Última atualização: 11 de dezembro de 2026
 
-## 1. Sobre o aplicativo
+## 1. Quem é o responsável pelos dados
 
-O Grupo Joy IA é uma solução de inteligência artificial destinada à automação do atendimento ao cliente, comunicação empresarial e suporte às operações comerciais do Grupo Joy.
+O JOY IA PRO é o sistema de atendimento ao cliente com inteligência artificial usado pelas lojas do Grupo Joy no WhatsApp.
 
-## 2. Dados coletados
+Responsável pelo tratamento dos dados (controlador):
+**JOY JOY SUSHI DELIVERY ORIENTAL LTDA**, CNPJ **41.496.110/0001-73**, Brasil.
 
-Durante o atendimento pelo WhatsApp, poderão ser tratados os seguintes dados:
+Contato para assuntos de privacidade e proteção de dados: **joyjoysushideliveryoriental@gmail.com**
 
-- Nome do cliente.
-- Número de telefone.
-- Mensagens enviadas durante o atendimento.
-- Informações relacionadas a pedidos.
-- Endereço de entrega, quando necessário.
+## 2. Como o sistema funciona
 
-## 3. Finalidade do tratamento
+Quando um cliente envia uma mensagem para o WhatsApp de uma loja do Grupo Joy, a mensagem chega ao JOY IA PRO pela WhatsApp Business Platform, a API oficial da Meta. O sistema usa inteligência artificial para responder dúvidas sobre cardápio, produtos, horários e funcionamento da loja. A qualquer momento, um atendente da loja pode pausar a resposta automática e continuar a conversa pessoalmente.
 
-Os dados serão utilizados para:
+Os pedidos e pagamentos não são feitos dentro do JOY IA PRO. Quando o cliente quer fazer um pedido, recebe o link da loja na plataforma Anota Aí, onde finaliza a compra. Os dados informados no Anota Aí seguem a política de privacidade daquela plataforma.
 
-- Realizar atendimento automatizado.
-- Responder dúvidas sobre produtos e serviços.
-- Auxiliar na realização e no acompanhamento de pedidos.
-- Prestar suporte aos clientes.
-- Melhorar a qualidade do atendimento.
+## 3. Dados tratados
 
-## 4. Integrações tecnológicas
+- Número de telefone do WhatsApp.
+- Nome de perfil exibido no WhatsApp.
+- Conteúdo das mensagens trocadas com a loja, com data e hora.
+- Histórico de conversas e contatos do WhatsApp Business da loja, quando a própria loja autoriza essa sincronização ao conectar o número.
 
-O aplicativo poderá utilizar serviços de terceiros, incluindo WhatsApp Business Platform (Meta), n8n e OpenAI, para processamento de mensagens, automação de tarefas e geração de respostas.
+O JOY IA PRO não solicita nem armazena dados de pagamento.
 
-O tratamento de dados deverá respeitar as políticas aplicáveis desses serviços e a legislação vigente.
+## 4. Para que os dados são usados
 
-## 5. Segurança e armazenamento
+- Responder automaticamente às mensagens dos clientes.
+- Permitir que a equipe da loja acompanhe as conversas e assuma o atendimento.
+- Enviar o link de pedido da loja e informações sobre produtos e serviços.
+- Enviar modelos de mensagem aprovados pela Meta, quando aplicável.
+- Manter a segurança e o bom funcionamento do sistema.
 
-O Grupo Joy compromete-se a adotar medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados, perdas e utilização indevida.
+Os dados não são vendidos nem usados para publicidade de terceiros.
 
-Os dados serão mantidos pelo período necessário ao cumprimento das finalidades informadas e das obrigações legais aplicáveis.
+## 5. Empresas que participam do tratamento
 
-## 6. Compartilhamento de dados
+| Empresa | Função no JOY IA PRO | Local de processamento |
+|---|---|---|
+| **Meta Platforms** (WhatsApp Business Platform) | Entrega e recebimento das mensagens do WhatsApp | Conforme a infraestrutura da Meta |
+| **OpenAI** | Processa o texto das mensagens para gerar as respostas da inteligência artificial | Estados Unidos |
+| **Cloudflare** | Hospeda o sistema, processa as requisições e armazena o banco de dados com contatos e conversas | Estados Unidos e Brasil |
 
-Os dados poderão ser compartilhados com prestadores de serviços tecnológicos quando necessário ao funcionamento do aplicativo ou para cumprimento de obrigações legais.
+Como a OpenAI e a Cloudflare processam dados fora do Brasil, pode haver transferência internacional de dados, feita apenas para a prestação do serviço e conforme a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018).
 
-O Grupo Joy não comercializa dados pessoais dos clientes.
+## 6. Armazenamento e segurança
 
-## 7. Direitos dos titulares
+Os dados ficam armazenados na infraestrutura da Cloudflare. O acesso ao painel do sistema é restrito à equipe autorizada, com usuário e senha, e as credenciais de acesso às integrações são guardadas de forma criptografada.
 
-Em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), os usuários poderão solicitar acesso, correção, informações sobre o tratamento e exclusão de seus dados, observadas as hipóteses legais de conservação.
+Os dados são mantidos pelo tempo necessário para o atendimento e para o cumprimento de obrigações legais, ou até que o titular peça a exclusão, observadas as hipóteses legais de conservação.
 
-## 8. Exclusão de dados e contato
+## 7. Direitos do titular
 
-Para solicitar a exclusão de dados pessoais ou esclarecer dúvidas sobre esta política, entre em contato pelo e-mail:
+Nos termos da LGPD, o titular pode pedir confirmação de que seus dados são tratados, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, informação sobre com quem os dados são compartilhados e eliminação dos dados. Também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).
 
-gbgabriel392@gmail.com
+## 8. Como pedir a exclusão dos dados
+
+A exclusão é feita manualmente pela equipe, mediante solicitação:
+
+1. Envie um e-mail para **joyjoysushideliveryoriental@gmail.com** com o assunto "Exclusão de dados", informando o número de WhatsApp usado nas conversas. O pedido também pode ser feito por mensagem no WhatsApp da loja.
+2. Para proteger o titular, podemos pedir uma confirmação de que o pedido foi feito pelo dono do número.
+3. O pedido é atendido em até **15 dias**. A exclusão abrange os contatos e as mensagens guardados no JOY IA PRO, e a confirmação é enviada pelo mesmo canal do pedido.
+4. Dados que precisem ser guardados por obrigação legal serão mantidos apenas pelo prazo exigido, e o titular será informado.
 
 ## 9. Alterações nesta política
 
-Esta política poderá ser atualizada conforme alterações nas funcionalidades do aplicativo, nos serviços utilizados ou na legislação aplicável.
+Esta política pode ser atualizada quando houver mudanças no sistema, nos serviços usados ou na legislação. A data da última atualização fica no topo desta página.
 
-**Grupo Joy IA — Inteligência Artificial e Automação Empresarial.**
+Grupo Joy IA — Atendimento com inteligência artificial.
